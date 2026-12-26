@@ -2,7 +2,6 @@ package main
 
 import (
 	"container/heap"
-	"fmt"
 )
 
 type IntMinHeap []int
@@ -23,12 +22,9 @@ func (h *IntMinHeap) Push(x any) {
 	*h = append(*h, x.(int))
 }
 
-func main() {
+func findKthLargest(nums []int, k int) int {
 	h := &IntMinHeap{}
 	heap.Init(h)
-
-	nums := [6]int{45, 123, 888, 10000, 4, 7}
-	k := 3
 
 	for _, num := range nums {
 		heap.Push(h, num)
@@ -37,5 +33,12 @@ func main() {
 		}
 	}
 
-	fmt.Println((*h)[0])
+	return (*h)[0]
 }
+
+// func main() {
+// 	nums := []int{45, 123, 888, 10000, 4, 7}
+// 	k := 3
+
+// 	fmt.Println(findKthLargest(nums, k))
+// }
