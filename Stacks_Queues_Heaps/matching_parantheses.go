@@ -1,7 +1,5 @@
 package main
 
-import "fmt"
-
 func isValidParantheses(s string) bool {
 	var stack []rune
 	mapping := map[rune]rune{
@@ -25,10 +23,10 @@ func isValidParantheses(s string) bool {
 	return len(stack) == 0
 }
 
-func main() {
-	firstString := "((({{[]}})))"
-	fmt.Println(isValidParantheses(firstString))
+// func main() {
+// 	firstString := "((({{[]}})))"
+// 	fmt.Println(isValidParantheses(firstString))
 
-	secondString := "((({{]]}})))"
-	fmt.Println(isValidParantheses(secondString))
-}
+// 	secondString := "((({{]]}})))"
+// 	fmt.Println(isValidParantheses(secondString))
+// }
