@@ -1,7 +1,5 @@
 package main
 
-import "fmt"
-
 func isAnagram(s, t string) bool {
 	if len(s) != len(t) {
 		return false
@@ -22,8 +20,8 @@ func isAnagram(s, t string) bool {
 	return true
 }
 
-func main() {
-	fmt.Println(isAnagram("anagram", "nagaram"))
-	fmt.Println(isAnagram("anagram", "nagaaaram"))
-	fmt.Println(isAnagram("anagram", "nagbbaram"))
-}
+// func main() {
+// 	fmt.Println(isAnagram("anagram", "nagaram"))
+// 	fmt.Println(isAnagram("anagram", "nagaaaram"))
+// 	fmt.Println(isAnagram("anagram", "nagbbaram"))
+// }
