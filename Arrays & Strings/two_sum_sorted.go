@@ -1,7 +1,5 @@
 package main
 
-import "fmt"
-
 func twoSumSorted(nums []int, target int) []int {
 	left, right := 0, len(nums)-1
 
@@ -19,7 +17,7 @@ func twoSumSorted(nums []int, target int) []int {
 	return []int{}
 }
 
-func main() {
-	nums := []int{1, 2, 56, 220, 1120}
-	fmt.Println(twoSumSorted(nums, 276))
-}
+// func main() {
+// 	nums := []int{1, 2, 56, 220, 1120}
+// 	fmt.Println(twoSumSorted(nums, 276))
+// }
