@@ -1,7 +1,6 @@
 package main
 
 import (
-	"fmt"
 	"sort"
 )
 
@@ -25,13 +24,11 @@ func mergeIntervals(intervals [][]int) [][]int {
 		}
 	}
 
-	fmt.Println(merged)
-
-	return [][]int{}
+	return merged
 }
 
 // func main() {
 // 	intervals := [][]int{{1, 3}, {2, 6}, {9, 15}, {8, 10}, {25, 26}}
 
-// 	mergeIntervals(intervals)
+// 	fmt.Println(mergeIntervals(intervals))
 // }
